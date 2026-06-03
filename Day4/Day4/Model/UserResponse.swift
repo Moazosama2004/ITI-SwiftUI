@@ -6,3 +6,7 @@
 //
 
 import Foundation
+
+struct UserResponse : Codable {
+    let users : [User]
+}
